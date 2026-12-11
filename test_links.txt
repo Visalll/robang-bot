@@ -1,0 +1,34 @@
+ROBANG LINK TEST FILE
+All "bad" links below use test-only addresses (.test, .example, .invalid and the
+192.0.2.x documentation range). They can't reach any real website, so this file is
+safe to send around. The 3 "should pass" links are real official Telegram addresses.
+
+--- SHOULD PASS (official Telegram) ---
+https://telegram.org/faq
+https://t.me/telegram
+https://telegram.me/durov
+
+--- FAKE TELEGRAM DOMAINS (should be DANGER) ---
+https://telegram-verify.test/login
+https://tg-premium-gift.test/claim
+http://telegram.org.account-check.test/auth
+https://web-telegram.example/security-check
+
+--- LOOKALIKES (should be DANGER) ---
+https://teIegram.test/login            (capital I instead of l)
+https://te1egram.test/verify           (number 1 instead of l)
+https://xn--telegrm-cxa.test/login     (punycode: hidden foreign letters)
+
+--- RISKY PATTERNS (should be WARNING) ---
+http://192.0.2.10/telegram/login       (raw IP address instead of a name)
+https://bit.ly/robang-test-00          (link shortener)
+https://telegra.ph/robang-test-page    (Telegram's real blog site, often abused for fake pages)
+https://vote-for-sokha.test/contest    (bait word: vote)
+https://free-gift.invalid/telegram     (bait word: gift)
+
+--- QR LOGIN TRICK (should be DANGER) ---
+tg://login?token=ROBANGTESTTOKENxxxxxxxxxxxxxxxx
+
+--- HIDDEN LINK (only testable in a real Telegram message, not in this file) ---
+Write a message where the text says https://t.me/telegram
+but the link behind it goes to https://telegram-verify.test/login
